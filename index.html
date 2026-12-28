@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fat Loss Diet Creator | Kerala Edition</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <div class="app-container">
+        <header>
+            <h1>Fat Loss Diet</h1>
+            <p>Simple. Effective. Kerala Style.</p>
+        </header>
+
+        <main>
+            <section id="input-section" class="card fade-in">
+                <h2>Let's Start Your Diet Journey here!</h2>
+                <form id="diet-form">
+                    <div class="form-group">
+                        <label for="age">Age</label>
+                        <input type="number" id="age" required min="10" max="100" placeholder="e.g. 25">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="weight">Weight (kg)</label>
+                        <input type="number" id="weight" required min="30" max="200" placeholder="e.g. 70">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="height">Height (cm)</label>
+                        <input type="number" id="height" required min="100" max="250" placeholder="e.g. 175">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="gender">Gender</label>
+                        <select id="gender" required>
+                            <option value="male">Male</option>
+                            <option value="female">Female</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="activity">Activity Level</label>
+                        <select id="activity" required>
+                            <option value="1.2">Sedentary (Little or no exercise)</option>
+                            <option value="1.375">Lightly Active (1-3 days/week)</option>
+                            <option value="1.55">Moderately Active (3-5 days/week)</option>
+                            <option value="1.725">Very Active (6-7 days/week)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="preference">Food Preference</label>
+                        <select id="preference" required>
+                            <option value="non-veg">Non-Vegetarian</option>
+                            <option value="veg">Vegetarian</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="btn-primary">Generate My Plan</button>
+                </form>
+            </section>
+
+            <section id="result-section" class="card hidden">
+                <div class="result-header">
+                    <h2>Your Weekly Plan</h2>
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <span class="stat-label">Daily Calories</span>
+                            <span class="stat-value" id="res-calories">--</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Water Intake</span>
+                            <span class="stat-value" id="res-water">-- L</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="meal-plan-container" class="meal-plan">
+                    <!-- Day cards will be injected here -->
+                </div>
+
+                <div id="grocery-section" class="grocery-section">
+                    <h3>Shopping List</h3>
+                    <p class="subtitle">Ingredients for your week</p>
+                    <div id="grocery-list-container" class="grocery-list">
+                        <!-- Items injected here -->
+                    </div>
+                </div>
+
+                <button id="reset-btn" class="btn-secondary">Generate Again</button>
+            </section>
+        </main>
+
+        <footer>
+            <p>Generated locally. No data sent to server.</p>
+        </footer>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
